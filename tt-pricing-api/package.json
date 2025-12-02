@@ -4,12 +4,14 @@
   "type": "module",
   "version": "1.0.0",
   "dependencies": {
+    "cors": "^2.8.5",
     "express": "^4.19.2",
     "helmet": "^7.0.0",
-    "cors": "^2.8.5"
+    "serverless-http": "^3.0.0"
   },
   "scripts": {
-    "start": "node server.js",
-    "dev": "node dev-server.js"
+    "dev": "node server.js",
+    "start:local": "node server.local.js",
+    "check": "node -e \"console.log('OK')\""
   }
 }

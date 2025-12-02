@@ -1,7 +1,8 @@
 import express from "express";
 import helmet from "helmet";
 import cors from "cors";
-import { getBands, getTiersVersion } from "../../config/tiers.js";
+import { getBands, getTiersVersion } from "./config/tiers.js";
+
 
 const app = express();
 app.use(helmet());
